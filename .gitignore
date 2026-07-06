@@ -1,0 +1,19 @@
+# 서비스키·개인정보가 담긴 파일은 절대 커밋하지 않기
+.env
+*.key
+성남_매매실거래_원본.csv
+
+# 실거래가 캐시 (API로 다시 받을 수 있는 데이터 — 커밋 불필요)
+data/
+
+# 스크린샷 (용량 큰 바이너리)
+_app_shot*.png
+
+# 파이썬
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Claude Code 개인 설정
+.claude/settings.local.json
